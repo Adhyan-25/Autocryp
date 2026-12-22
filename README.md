@@ -9,6 +9,12 @@
 ![Stack](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
 ![Stack](https://img.shields.io/badge/TailwindCSS-3-06B6D4?logo=tailwindcss)
 
+<p align="center">
+  <img src="docs/media/demo.gif" width="880" alt="Concept diagram tracing an illustrative Bitcoin transfer from one address to two recipients.">
+</p>
+
+**Concept preview.** This animation illustrates the proposed transaction flow. The app source is missing from this snapshot.
+
 ## Intended features
 
 - Address and transaction lookup
